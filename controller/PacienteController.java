@@ -5,7 +5,6 @@ import model.PacienteDAO;
 import model.ListaEnlazadaPacientes;
 import view.VentanaPrincipal;
 import javax.swing.JOptionPane;
-import java.util.List;
 
 public class PacienteController {
     private VentanaPrincipal vista;

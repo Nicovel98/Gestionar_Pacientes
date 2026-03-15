@@ -1,0 +1,25 @@
+# Archivos compilados y build
+*.class
+bin/
+target/
+build/
+out/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Librerías y dependencias
+lib/*.jar
+*.jar
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.swp
+.DS_Store
+
